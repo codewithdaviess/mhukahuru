@@ -1,4 +1,4 @@
-import { UserRound } from "lucide-react";
+import Image from "next/image";
 
 export const metadata = {
   title: "Davies Gotosa | About Me",
@@ -33,12 +33,14 @@ export default function Home() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-16 sm:px-8 sm:py-20">
       <header>
-        <div
-          aria-hidden="true"
-          className="mb-6 flex h-24 w-24 items-center justify-center rounded-full border border-gray-200 bg-gray-50 text-gray-500"
-        >
-          <UserRound size={40} strokeWidth={1.5} />
-        </div>
+        <Image
+          src="/images/profile.JPG"
+          alt="Davies Gotosa"
+          width={128}
+          height={128}
+          className="mb-6 h-32 w-32 rounded-full border border-gray-200 object-cover"
+          priority
+        />
         <h1 className="text-3xl font-semibold tracking-tight text-[#333333] sm:text-4xl">
           Davies Gotosa
         </h1>
